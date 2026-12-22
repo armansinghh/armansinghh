@@ -12,7 +12,7 @@ To know more check out [dev portfolio](https://armansingh.vercel.app) and for cr
 
 <a href="https://github.com/armansinghh/echoes-of-ember"> <b>Echoes of Ember</b> </a> - atmospheric 2D game built with Godot.
 
-<i>getting back to <a href="https://github.com/armansinghh/handwriting-crnn">Handwriting to Text Model</a>, <a href="https://github.com/armansinghh/contexto">Contexto - Semantic Search Engine</a>, and <a href="https://github.com/armansinghh/llm-memory-os">LLM Memory OS</a> whenever I get time</i>
+<i>getting back to <a href="https://github.com/armansinghh/handwritten-text-recognition">Handwriting to Text Model</a>, <a href="https://github.com/armansinghh/contexto">Semantic Search Engine</a>, and <a href="https://github.com/armansinghh/llm-memory-os">LLM Memory OS</a> whenever I get time</i>
 
 <h2>Connect</h2>
 
